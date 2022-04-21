@@ -1,4 +1,4 @@
-json = {
+{
 	"firstName":"Shashank",
 	"lastName":"Kulkarni",
 	"mobileNo":"7697370417",
@@ -39,3 +39,9 @@ json = {
 		}
 	]
 }
+
+# Insert Queries:
+SQL for party with person type: INSERT INTO PARTY (PARTY_ID, PARTY_TYPE_ID, STATUS_ID) VALUES ("1000", "PERSON", "PARTY_ENABLED")
+
+SQL to create value in table person: INSERT INTO PERSON (PARTY_ID, FIRST_NAME, LAST_NAME, GENDER) VALUES ("1000", "LAKHAN", "DHAKAD", "M")
+
