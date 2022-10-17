@@ -1,4 +1,6 @@
-# Party:
+# Party: Party is an Entity that will be a person, vendor, or group company. For Ex In a company, the employe is a party, and the company's client is also a party.
+
+
 {
 	"firstName":"Shashank",
 	"lastName":"Kulkarni",
