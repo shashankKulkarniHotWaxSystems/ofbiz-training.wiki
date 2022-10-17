@@ -1,0 +1,1 @@
+Party is an Entity that will be a person, vendor, or group company.
