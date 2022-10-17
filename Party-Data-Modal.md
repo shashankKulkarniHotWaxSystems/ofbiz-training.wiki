@@ -49,5 +49,5 @@ Party is an Entity that will be a person, vendor, or group company. For Ex In a 
 # Insert Queries:
 SQL for party with person type: INSERT INTO PARTY (PARTY_ID, PARTY_TYPE_ID, STATUS_ID) VALUES ("1000", "PERSON", "PARTY_ENABLED")
 
-SQL to create value in table person: INSERT INTO PERSON (PARTY_ID, FIRST_NAME, LAST_NAME, GENDER) VALUES ("1000", "LAKHAN", "DHAKAD", "M")
+SQL to create value in table person: INSERT INTO PERSON (PARTY_ID, FIRST_NAME, LAST_NAME, GENDER) VALUES ("1000", "SHASHANK", "KULKARNI", "M")
 
