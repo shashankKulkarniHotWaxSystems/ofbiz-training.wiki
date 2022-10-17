@@ -12,3 +12,16 @@
 "currencyUom":"USD"
 }
 ```
+
+## orderItem
+```
+"orderId": "order_1",
+"orderItemSeqId": "0001",
+"orderItemTypeId": "PRODUCT_ORDER_ITEM",
+"orderItemGroupSeqId": "",
+"prodCatelogId":"DemoCatelog",
+"quantity":"10",
+"unitPrice":"100",
+"itemDescription":"tv",
+"statusId":"ITEM_CREATED"
+```
