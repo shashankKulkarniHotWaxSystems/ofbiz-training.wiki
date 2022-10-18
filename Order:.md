@@ -27,4 +27,5 @@
 ```
 ##Order SQL Query
 ```
+insert into orderHeader (orderId , orderTypeId, orderName , priority, orderDate, entryDate, statusId, currencyUom) valus ('ORDER_1', 'PURCHASE_ORDER', 'Demo_order', '0', '2021-10-15 8:00:00', '2021-10-15 8:00:00', 'ORDER_CREATED', 'USD');
 ```
